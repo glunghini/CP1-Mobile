@@ -1,4 +1,5 @@
-# Chat com Firebase
+E# Chat com Firebase
+E# Chat com Firebase
 
 Aplicativo de chat 1 para 1 em React Native com TypeScript, usando Firebase Authentication
 e Firebase Realtime Database. Desenvolvido para o CheckPoint 1 de Mobile Development & IoT.
@@ -107,33 +108,28 @@ o que ja elimina todas as combinacoes proibidas.
 
 ### 1.1 Tela de login
 
-![Tela de login](docs/prints/01-login.png)
+<img width="438" height="826" alt="image" src="https://github.com/user-attachments/assets/d3c89418-7a49-4852-8722-41876c83c14e" />
 
 ### 1.2 Cadastro com e-mail e senha
 
-![Cadastro](docs/prints/02-cadastro.png)
+<img width="440" height="828" alt="image" src="https://github.com/user-attachments/assets/543b6d48-dde8-4f0c-b037-4e707e94f00f" />
 
 ### 1.3 Tratamento de credenciais invalidas
 
-![Erro de credencial](docs/prints/03-erro-credencial.png)
+<img width="440" height="828" alt="image" src="https://github.com/user-attachments/assets/22332222-eff4-4a36-a42e-361f6a8c694c" />
 
-### 1.4 Loading durante a autenticacao
 
-![Loading no login](docs/prints/04-loading-login.png)
+### 1.4 Login com Google
 
-### 1.5 Login com Google
+<img width="439" height="828" alt="image" src="https://github.com/user-attachments/assets/6dd6067a-69fe-495a-beb6-bac50a422f66" />
 
-![Login com Google](docs/prints/05-login-google.png)
 
-### 1.6 Login com Apple
-
-![Login com Apple](docs/prints/06-login-apple.png)
-
-### 1.7 Usuarios criados no Firebase Authentication
+### 1.5 Usuarios criados no Firebase Authentication
 
 Print do console mostrando os usuarios e a coluna de provedor.
 
-![Usuarios no Authentication](docs/prints/07-console-authentication.png)
+<img width="934" height="246" alt="image" src="https://github.com/user-attachments/assets/67db4d91-2eea-4f08-91a9-65f3dda55941" />
+
 
 ## 2. Regra entre provedores
 
@@ -141,72 +137,59 @@ Print do console mostrando os usuarios e a coluna de provedor.
 
 Deve listar apenas usuarios Google e Apple.
 
-![Contatos do usuario e-mail e senha](docs/prints/08-contatos-password.png)
+<img width="440" height="828" alt="image" src="https://github.com/user-attachments/assets/31970978-695b-4456-b5e0-e3db44502698" />
 
 ### 2.2 Contatos vistos por um usuario Google ou Apple
 
 Deve listar apenas usuarios de e-mail e senha.
 
-![Contatos do usuario Google](docs/prints/09-contatos-google.png)
+<img width="440" height="826" alt="image" src="https://github.com/user-attachments/assets/b6a91882-3726-4d09-8118-755428b57b68" />
 
-### 2.3 Nenhum contato disponivel
-
-Estado exibido quando nao existe usuario compativel.
-
-![Sem contatos](docs/prints/10-sem-contatos.png)
 
 ## 3. Chat
 
-### 3.1 Conversa sem mensagens
-
-![Conversa vazia](docs/prints/11-chat-vazio.png)
-
-### 3.2 Mensagens enviadas e recebidas
+### 3.1 Mensagens enviadas e recebidas
 
 Diferenciacao visual entre os dois lados.
 
-![Conversa com mensagens](docs/prints/12-chat-mensagens.png)
+<img width="406" height="830" alt="image" src="https://github.com/user-attachments/assets/280c0418-53cf-4e25-9914-eccab67b2ce0" />
 
-### 3.3 Atualizacao em tempo real
+
+### 3.2 Atualizacao em tempo real
 
 Os dois dispositivos lado a lado com a mesma conversa aberta.
 
-![Tempo real](docs/prints/13-tempo-real.png)
+<img width="1007" height="982" alt="image" src="https://github.com/user-attachments/assets/0f11d6ce-9058-4bb4-bbae-c3d05ce3bb8c" />
+
 
 ## 4. Realtime Database
 
 ### 4.1 No `users`
 
-![No users](docs/prints/14-database-users.png)
+<img width="435" height="464" alt="image" src="https://github.com/user-attachments/assets/e650346d-5819-44f9-ae14-21e07002139e" />
+
 
 ### 4.2 No `conversations`
 
 Mostrando os dois participantes da conversa.
 
-![No conversations](docs/prints/15-database-conversations.png)
+<img width="613" height="296" alt="image" src="https://github.com/user-attachments/assets/38d32626-1203-47b9-bf78-e24cdd7ae848" />
+
 
 ### 4.3 No `messages`
 
 Mostrando `senderId`, `receiverId`, `text` e `createdAt`.
 
-![No messages](docs/prints/16-database-messages.png)
+<img width="580" height="509" alt="image" src="https://github.com/user-attachments/assets/5f374cd0-bca0-48d7-bce8-2fe890a3fd08" />
+
 
 ### 4.4 Regras de seguranca publicadas
 
-![Regras do banco](docs/prints/17-database-regras.png)
+<img width="1158" height="359" alt="image" src="https://github.com/user-attachments/assets/182a150d-c3db-4492-98a7-4acfdbbee4e7" />
 
-## 5. Logout
-
-Retorno para a tela de autenticacao apos encerrar a sessao.
-
-![Logout](docs/prints/18-logout.png)
 
 ---
 
 ## Observacoes de execucao
 
-- **E-mail e senha**: funciona no Android, iOS e navegador pelo Expo Go.
-- **Google**: executado no navegador, onde o app usa `signInWithPopup`. No celular o fluxo OAuth
-  exige um development build, entao o botao informa isso ao usuario.
-- **Apple**: implementado em `src/services/authService.ts` com nonce, `identityToken` e
-  `OAuthProvider('apple.com')`. A execucao depende de dispositivo iOS com development build.
+- Não consegui executar login pela Apple, exigia uma conta premium.
